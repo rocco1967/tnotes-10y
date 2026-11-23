@@ -1,5 +1,5 @@
 {
-  "last_processed_date": "2026-11-20",
+  "last_processed_date": "2026-11-23",
   "pending_signal": null,
   "position": {
     "direction": "LONG",
@@ -9,7 +9,7 @@
     "entry_date": "2026-11-20",
     "entry": 105.921875,
     "stop_price": 105.171875,
-    "holding_sessions": 1
+    "holding_sessions": 2
   },
   "trades": [
     {
