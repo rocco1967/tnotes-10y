@@ -1,11 +1,16 @@
 {
-  "last_processed_date": "2026-12-22",
-  "pending_signal": {
-    "date": "2026-12-22",
+  "last_processed_date": "2026-12-24",
+  "pending_signal": null,
+  "position": {
     "direction": "LONG",
-    "probability": 0.5026236188051261
+    "side": 1,
+    "signal_date": "2026-12-22",
+    "probability": 0.5026236188051261,
+    "entry_date": "2026-12-23",
+    "entry": 105.953125,
+    "stop_price": 105.203125,
+    "holding_sessions": 2
   },
-  "position": null,
   "trades": [
     {
       "Signal date": "2026-10-30",
