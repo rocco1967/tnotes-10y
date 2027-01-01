@@ -1,16 +1,11 @@
 {
-  "last_processed_date": "2026-12-29",
-  "pending_signal": null,
-  "position": {
+  "last_processed_date": "2026-12-31",
+  "pending_signal": {
+    "date": "2026-12-31",
     "direction": "LONG",
-    "side": 1,
-    "signal_date": "2026-12-22",
-    "probability": 0.5026236188051261,
-    "entry_date": "2026-12-23",
-    "entry": 105.953125,
-    "stop_price": 105.203125,
-    "holding_sessions": 4
+    "probability": 0.5026236188051261
   },
+  "position": null,
   "trades": [
     {
       "Signal date": "2026-10-30",
@@ -110,6 +105,28 @@
       "Reason": "Scadenza 5 sessioni",
       "Gross PnL": 1.3125,
       "Net PnL": 1.2825
+    },
+    {
+      "Signal date": "2026-12-22",
+      "Entry date": "2026-12-23",
+      "Exit date": "2026-12-30",
+      "Direction": "LONG",
+      "Entry": 105.953125,
+      "Exit": 105.8125,
+      "Reason": "Scadenza 5 sessioni",
+      "Gross PnL": -0.140625,
+      "Net PnL": -0.170625
+    },
+    {
+      "Signal date": "2026-12-30",
+      "Entry date": "2026-12-31",
+      "Exit date": "2026-12-31",
+      "Direction": "LONG",
+      "Entry": 105.671875,
+      "Exit": 104.921875,
+      "Reason": "Stop",
+      "Gross PnL": -0.75,
+      "Net PnL": -0.78
     }
   ]
 }
